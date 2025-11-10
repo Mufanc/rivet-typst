@@ -28,9 +28,9 @@
 /// - ltr-bits (bool): If true, bits are placed with the LSB on the left instead of the right
 /// -> dictionary
 #let config(
-  default-font-family: "Ubuntu Mono",
+  default-font-family: "DejaVu Sans Mono",
   default-font-size: 15pt,
-  italic-font-family: "Ubuntu Mono",
+  italic-font-family: "Libertinus Serif",
   italic-font-size: 12pt,
   background: white,
   text-color: black,
